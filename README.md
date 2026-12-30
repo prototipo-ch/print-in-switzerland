@@ -26,7 +26,7 @@ A real answer from 30 December 2026, for a 40 × 40 × 20 mm corner:
 | --- | ---: |
 | Printing: plastic and time | 3.40 |
 | Quantity discount | −0.15 |
-| Setup and finishing | 3.10 |
+| Setup | 3.10 |
 | By letter with tracking | 4.20 |
 | **Total** | **10.55** |
 
