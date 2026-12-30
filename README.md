@@ -18,6 +18,8 @@ In a folder with your model, ask:
 
 > What does it cost to print corner.stl, five pieces in PETG?
 
+Your model is sent to prototipo.ch to work out the price. What happens to it: <https://prototipo.ch/privacy>.
+
 A real answer from 30 December 2026, for a 40 × 40 × 20 mm corner:
 
 | Line | CHF |
