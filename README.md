@@ -20,17 +20,13 @@ In a folder with your model, ask:
 
 Your model is sent to prototipo.ch to work out the price. What happens to it: <https://prototipo.ch/privacy>.
 
-A real answer from 30 December 2026, for a 40 × 40 × 20 mm corner:
+The answer names:
 
-| Line | CHF |
-| --- | ---: |
-| Printing: plastic and time | 3.40 |
-| Quantity discount | −0.15 |
-| Setup | 3.10 |
-| By letter with tracking | 4.20 |
-| **Total** | **10.55** |
+- the total in Swiss francs with postage, and each line of it: printing, setup, discount for several pieces, delivery
+- the day it would be sent
+- a link to look at the part in 3D, order and pay
 
-With it come the day it would be sent and a link to look at the part in 3D, order and pay. Prices can change: the shop's answer is what counts.
+What things cost today, with five real examples: <https://prototipo.ch/cost>.
 
 Files: STL, 3MF, STEP, OBJ or PLY, up to 250 mm on each side. Printed in PLA or PETG.
 
