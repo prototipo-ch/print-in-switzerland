@@ -1,0 +1,9 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "ch.prototipo/print",
+  "title": "prototipo.ch, 3D printing",
+  "description": "Price and date for 3D printing STL, 3MF, STEP, OBJ, PLY in PLA or PETG. Zürich, Switzerland.",
+  "version": "1.0.0",
+  "websiteUrl": "https://prototipo.ch/developers",
+  "remotes": [{ "type": "streamable-http", "url": "https://prototipo.ch/mcp" }]
+}
